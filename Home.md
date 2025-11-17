@@ -68,5 +68,6 @@ Desarrollar una aplicación Android que permita a los usuarios registrar, visual
 
 15.Como usuario que valora la privacidad, quiero que mis datos no se envíen a servidores externos, para tener control total sobre mi información personal.
 
-link mockups
+**## link mockups**
+
 https://www.figma.com/design/DpmLfpJLNrxoZf3tRjpRGf/Untitled?node-id=0-1&t=kkIS69g0Up2kpcT7-1
