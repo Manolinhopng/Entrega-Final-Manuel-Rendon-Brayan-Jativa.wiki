@@ -36,7 +36,7 @@ Desarrollar una aplicación Android que permita a los usuarios registrar, visual
 * RNF04 — **Usabilidad:** interfaz adaptada a Android (Material / Jetpack Compose), accesible y usable con una mano.
 * RNF05 — **Compatibilidad:** soportar Android API mínima (ej: 24+) y adaptarse a pantallas desde 360×640 en adelante.
 
-### **Historias de usuario  **
+### Historias de usuario 
 
 1. Como usuario nuevo, quiero registrarme con mi correo y contraseña, para crear mi perfil personal y comenzar a registrar mis entrenamientos.
 
