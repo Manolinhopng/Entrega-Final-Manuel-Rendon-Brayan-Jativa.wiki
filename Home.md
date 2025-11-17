@@ -1,4 +1,4 @@
-Objetivo general n/
+Objetivo general n\
 Desarrollar una aplicación Android que permita a los usuarios registrar, visualizar y analizar sus entrenamientos de gimnasio de forma sencilla, segura y eficiente.
 Objetivos específicos
 Registrar tus datos de nombre, edad, peso, corre, género y contraseña
