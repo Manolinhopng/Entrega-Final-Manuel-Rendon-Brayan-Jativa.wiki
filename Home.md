@@ -1,7 +1,7 @@
 ### Definición del Problema
 Muchos usuarios que asisten al gimnasio enfrentan dificultades para llevar un registro sistemático de sus entrenamientos, lo que dificulta medir su progreso, mantener la motivación y planificar mejoras. Las soluciones existentes —ya sean aplicaciones de terceros o cuadernos físicos— suelen ser complejas, requerir conexión a internet, no ser personalizables o no ofrecer estadísticas accesibles. Además, muchas apps dependen de servicios en la nube, lo que compromete la privacidad y la funcionalidad sin conexión.
 
-Por ello, se propone desarrollar una aplicación móvil Android que ofrezca una experiencia integral, intuitiva y 100% offline para el registro, seguimiento y análisis de entrenamientos de gimnasio. La app permitirá a los usuarios registrar sus rutinas, visualizar su evolución mediante estadísticas visuales y mantener el control total de sus datos, sin necesidad de cuentas en la nube ni dependencia de internet.
+Por ello, se propone desarrollar una aplicación móvil Android que ofrezca una experiencia integral, intuitiva para el registro, seguimiento y análisis de entrenamientos de gimnasio. La app permitirá a los usuarios registrar sus rutinas, visualizar su evolución mediante estadísticas visuales y mantener el control total de sus datos, sin necesidad de cuentas en la nube ni dependencia de internet.
 
 ### Objetivos
 **Objetivo General**
