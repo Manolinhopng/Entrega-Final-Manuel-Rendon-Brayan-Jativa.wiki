@@ -12,7 +12,7 @@ Desarrollar una aplicación Android que permita a los usuarios registrar, visual
 * Permitir el inicio de sesión mediante correo y contraseña.
 * Crear, editar y eliminar entrenamientos con ejercicios, series, repeticiones y peso.
 * Visualizar el historial de entrenamientos ordenado por fecha y duración.
-* Mostrar estadísticas semanales y mensuales (número de entrenamientos, tiempo total, volumen levantado) con gráficas para medir el progreso.
+* Mostrar estadísticas semanales y mensuales (número de entrenamientos, tiempo total y peso total) con gráficas para medir el progreso.
 
 
 ### **Requerimientos funcionales** 
@@ -23,18 +23,17 @@ Desarrollar una aplicación Android que permita a los usuarios registrar, visual
 * RF04 — Asignar nombre personalizado a cada entrenamiento (ej: “Pecho y tríceps”, “Piernas”)
 * RF05 — Calcular automáticamente el volumen total por ejercicio y por entrenamiento (series × repeticiones × peso) 
 * RF06 — Ver historial de entrenamientos ordenado por fecha
-* RF07 — Generar estadísticas (nº entrenos por periodo, tiempo total, volumen levantado) y mostrar gráficas.
+* RF07 — Generar estadísticas (nº entrenos por periodo, tiempo total y peso total) y mostrar gráficas.
 * RF08 — Filtrar historial por fecha (día, semana, mes) o por nombre de entrenamiento
-* RF09 — Exportar historial de entrenamientos como archivo CSV o PDF (opción en menú de configuración)
-* RF10 — Notificación push opcional para recordar entrenamientos programados (ej: “Hoy es día de piernas”)
+* RF09 — Exportar historial de entrenamientos como archivo CSV o PDF
 
 ### **Requerimientos no funcionales**
  
 * RNF01 — **Rendimiento:** la app debe iniciar en < 3s en dispositivos modernos y listar historiales sin lag apreciable.
 * RNF02 — **Persistencia:** datos almacenados localmente con Room DB y exportables; respetar integridad ante cierres inesperados.
 * RNF03 — **Seguridad:** contraseñas almacenadas con hashing/seguro y conexiones externas mediante HTTPS.
-* RNF04 — **Usabilidad:** interfaz adaptada a Android (Material / Jetpack Compose), accesible y usable con una mano.
-* RNF05 — **Compatibilidad:** soportar Android API mínima (ej: 24+) y adaptarse a pantallas desde 360×640 en adelante.
+* RNF04 — **Usabilidad:** interfaz adaptada a Android, accesible y usable con una mano.
+* RNF05 — **Compatibilidad:** soportar Android API mínima (28+) y adaptarse a pantallas desde 360×640 en adelante.
 
 ### Historias de usuario 
 
