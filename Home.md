@@ -54,7 +54,7 @@ Desarrollar una aplicación Android que permita a los usuarios registrar, visual
 
 8. Como usuario con rutinas variables, quiero filtrar mi historial por mes o por nombre de entrenamiento, para analizar solo mis rutinas de “pecho y tríceps”.
 
-9. Como usuario que viaja o no tiene internet, quiero que la app funcione sin conexión, para registrar mis entrenamientos en cualquier lugar.
+9.
 
 10. Como usuario que quiere compartir su progreso, quiero exportar mi historial como archivo CSV o PDF, para entregárselo a mi entrenador o guardarlo en mi computadora.
 
