@@ -26,6 +26,7 @@ Desarrollar una aplicación Android que permita a los usuarios registrar, visual
 * RF07 — Generar estadísticas (nº entrenos por periodo, tiempo total y peso total) y mostrar gráficas.
 * RF08 — Filtrar historial por fecha (día, semana, mes) o por nombre de entrenamiento
 * RF09 — Exportar historial de entrenamientos como archivo CSV o PDF
+* RF10 — Permitir al usuario editar su perfil personal (nombre, edad, peso, altura, género) desde la sección de configuración o perfil.
 
 ### **Requerimientos no funcionales**
  
